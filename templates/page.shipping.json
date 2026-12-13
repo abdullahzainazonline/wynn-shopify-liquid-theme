@@ -1,0 +1,157 @@
+{
+  "sections": {
+    "banner": {
+      "type": "image-banner",
+      "settings": {
+        "image_overlay_opacity": 50,
+        "image_height": "small",
+        "desktop_content_position": "middle-center",
+        "show_text_box": true,
+        "desktop_content_alignment": "center",
+        "color_scheme": "scheme-4",
+        "mobile_content_alignment": "center",
+        "stack_images_on_mobile": true,
+        "show_text_below": false
+      },
+      "blocks": {
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "Shipping & Delivery",
+            "heading_size": "h1"
+          }
+        },
+        "text": {
+          "type": "text",
+          "settings": {
+            "text": "Delivering beauty to your doorstep, across all of Bangladesh",
+            "text_style": "subtitle"
+          }
+        }
+      },
+      "block_order": [
+        "heading",
+        "text"
+      ]
+    },
+    "main": {
+      "type": "main-page",
+      "settings": {
+        "padding_top": 52,
+        "padding_bottom": 36
+      }
+    },
+    "policy_highlights": {
+      "type": "multicolumn",
+      "settings": {
+        "title": "Delivery at a Glance",
+        "heading_size": "h2",
+        "image_width": "third",
+        "image_ratio": "square",
+        "columns_desktop": 3,
+        "column_alignment": "center",
+        "background_style": "none",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "scheme-2",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 52,
+        "padding_bottom": 52
+      },
+      "blocks": {
+        "nationwide": {
+          "type": "column",
+          "settings": {
+            "title": "Nationwide Coverage",
+            "text": "<p>We deliver all across Bangladesh — Dhaka, Chittagong, Sylhet, Rajshahi, Khulna, and beyond. If you're in Bangladesh, we'll reach you.<\/p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "packaging": {
+          "type": "column",
+          "settings": {
+            "title": "Secure Packaging",
+            "text": "<p>Every order is carefully packed in our signature Wynn Gallery packaging to protect your jewelry during transit and ensure a beautiful unboxing experience.<\/p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "policy": {
+          "type": "column",
+          "settings": {
+            "title": "Order Policy",
+            "text": "<p>Please note: there is no cancellation option once an order has been placed. We encourage you to DM us on Instagram before ordering if you have any questions.<\/p>",
+            "link_label": "Contact Us",
+            "link": "shopify:\/\/pages\/contact"
+          }
+        }
+      },
+      "block_order": [
+        "nationwide",
+        "packaging",
+        "policy"
+      ]
+    },
+    "faq": {
+      "type": "collapsible-content",
+      "settings": {
+        "heading": "Shipping & Delivery FAQs",
+        "heading_alignment": "center",
+        "layout": "none",
+        "color_scheme": "scheme-1",
+        "container_color_scheme": "scheme-1",
+        "open_first_collapsible_row": true,
+        "padding_top": 52,
+        "padding_bottom": 52
+      }
+    },
+    "cta": {
+      "type": "rich-text",
+      "blocks": {
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "Have a Question Before You Order?",
+            "heading_size": "h2"
+          }
+        },
+        "body": {
+          "type": "text",
+          "settings": {
+            "text": "<p>We're always happy to help. DM us on Instagram @wynngalleryshop and we'll get back to you as quickly as possible.<\/p>"
+          }
+        },
+        "button": {
+          "type": "button",
+          "settings": {
+            "button_label": "DM Us on Instagram",
+            "button_link": "https:\/\/www.instagram.com\/wynngalleryshop",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading",
+        "body",
+        "button"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "scheme-4",
+        "full_width": true,
+        "padding_top": 80,
+        "padding_bottom": 80
+      }
+    }
+  },
+  "order": [
+    "banner",
+    "main",
+    "policy_highlights",
+    "faq",
+    "cta"
+  ]
+}

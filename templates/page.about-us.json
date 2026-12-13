@@ -1,0 +1,236 @@
+{
+  "sections": {
+    "banner": {
+      "type": "image-banner",
+      "settings": {
+        "image_overlay_opacity": 50,
+        "image_height": "medium",
+        "desktop_content_position": "middle-center",
+        "show_text_box": true,
+        "desktop_content_alignment": "center",
+        "color_scheme": "scheme-4",
+        "mobile_content_alignment": "center",
+        "stack_images_on_mobile": true,
+        "show_text_below": false
+      },
+      "blocks": {
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "Our Story",
+            "heading_size": "h1"
+          }
+        },
+        "text": {
+          "type": "text",
+          "settings": {
+            "text": "The Heart Behind Wynn Gallery",
+            "text_style": "subtitle"
+          }
+        }
+      },
+      "block_order": [
+        "heading",
+        "text"
+      ]
+    },
+    "brand_intro": {
+      "type": "rich-text",
+      "blocks": {
+        "caption": {
+          "type": "caption",
+          "settings": {
+            "caption": "Est. Bangladesh",
+            "text_style": "caption"
+          }
+        },
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "A Passion for Timeless Beauty",
+            "heading_size": "h2"
+          }
+        },
+        "body": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Wynn Gallery was founded with a singular vision: to make exquisite, high-quality jewelry accessible to every woman in Bangladesh. We believe that every person deserves to wear something beautiful — a piece that reflects their inner elegance and marks the moments that matter most.<\/p><p>From our very first collection, we have been committed to curating jewelry that is not merely purchased, but treasured. Each piece in our gallery is selected for its craftsmanship, its beauty, and its ability to become a beloved part of your story.<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "caption",
+        "heading",
+        "body"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "scheme-1",
+        "full_width": true,
+        "padding_top": 80,
+        "padding_bottom": 80
+      }
+    },
+    "our_values": {
+      "type": "multicolumn",
+      "settings": {
+        "title": "The Wynn Promise",
+        "heading_size": "h2",
+        "image_width": "third",
+        "image_ratio": "square",
+        "columns_desktop": 3,
+        "column_alignment": "center",
+        "background_style": "none",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "scheme-2",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 52,
+        "padding_bottom": 52
+      },
+      "blocks": {
+        "authenticity": {
+          "type": "column",
+          "settings": {
+            "title": "Authentic Quality",
+            "text": "<p>Every piece we carry is 100% authentic and quality-verified. We stand behind the craftsmanship of our entire collection — what you see is exactly what you receive, and more.<\/p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "delivery": {
+          "type": "column",
+          "settings": {
+            "title": "Nationwide Delivery",
+            "text": "<p>We deliver all over Bangladesh — from the heart of Dhaka to the farthest corners of the country. Your jewelry is carefully packaged and delivered safely to your door.<\/p>",
+            "link_label": "Shipping Info",
+            "link": "shopify:\/\/pages\/shipping"
+          }
+        },
+        "service": {
+          "type": "column",
+          "settings": {
+            "title": "Personal Service",
+            "text": "<p>Have a question about a piece or need help choosing the perfect gift? DM us on Instagram at @wynngalleryshop. We're always happy to help you find your perfect piece.<\/p>",
+            "link_label": "Contact Us",
+            "link": "shopify:\/\/pages\/contact"
+          }
+        }
+      },
+      "block_order": [
+        "authenticity",
+        "delivery",
+        "service"
+      ]
+    },
+    "craftsmanship": {
+      "type": "image-with-text",
+      "settings": {
+        "image": "",
+        "height": "large",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "color_scheme": "scheme-3",
+        "mobile_content_alignment": "left",
+        "padding_top": 0,
+        "padding_bottom": 0
+      },
+      "blocks": {
+        "caption": {
+          "type": "caption",
+          "settings": {
+            "caption": "Curated with Care",
+            "text_style": "caption"
+          }
+        },
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "Every Piece, Thoughtfully Chosen",
+            "heading_size": "h2"
+          }
+        },
+        "text": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Our curation process is meticulous. Before any piece earns its place in the Wynn Gallery collection, it is assessed for its quality of materials, precision of craft, and enduring beauty. We believe in jewelry that doesn't just look beautiful today — but that you'll still reach for decades from now.<\/p><p>From delicate everyday rings to bold statement necklaces, each item is a reflection of our commitment to elegance and excellence.<\/p>",
+            "text_style": "body"
+          }
+        },
+        "button": {
+          "type": "button",
+          "settings": {
+            "button_label": "Shop the Collection",
+            "button_link": "shopify:\/\/collections\/all",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "caption",
+        "heading",
+        "text",
+        "button"
+      ]
+    },
+    "main": {
+      "type": "main-page",
+      "settings": {
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "cta": {
+      "type": "rich-text",
+      "blocks": {
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "Ready to Find Your Perfect Piece?",
+            "heading_size": "h2"
+          }
+        },
+        "body": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Explore our full collection of rings, necklaces, bracelets, and earrings. DM us on Instagram @wynngalleryshop for pricing and to place your order. We deliver all over Bangladesh.<\/p>"
+          }
+        },
+        "button": {
+          "type": "button",
+          "settings": {
+            "button_label": "Shop Now",
+            "button_link": "shopify:\/\/collections\/all",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading",
+        "body",
+        "button"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "scheme-4",
+        "full_width": true,
+        "padding_top": 80,
+        "padding_bottom": 80
+      }
+    }
+  },
+  "order": [
+    "banner",
+    "brand_intro",
+    "our_values",
+    "craftsmanship",
+    "main",
+    "cta"
+  ]
+}

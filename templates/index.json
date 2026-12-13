@@ -1,0 +1,420 @@
+{
+  "sections": {
+    "slideshow": {
+      "type": "slideshow",
+      "settings": {
+        "layout": "full_bleed",
+        "slide_height": "large",
+        "slider_visual": "dots",
+        "auto_rotate": true,
+        "change_slides_speed": 5,
+        "image_behavior": "none",
+        "show_text_below": false,
+        "accessibility_info": "Wynn Gallery — Jewelry Collections"
+      },
+      "blocks": {
+        "slide1": {
+          "type": "slide",
+          "settings": {
+            "image_overlay_opacity": 50,
+            "heading": "Wynn Gallery",
+            "heading_size": "h0",
+            "subheading": "Timeless Elegance, Delivered Across Bangladesh",
+            "button_label": "Explore Collections",
+            "link": "shopify:\/\/collections\/all",
+            "button_style_secondary": false,
+            "show_text_box": true,
+            "box_align": "middle-center"
+          }
+        },
+        "slide2": {
+          "type": "slide",
+          "settings": {
+            "image_overlay_opacity": 40,
+            "heading": "New Arrivals",
+            "heading_size": "h1",
+            "subheading": "The latest in luxury jewelry — just landed",
+            "button_label": "Shop New Arrivals",
+            "link": "shopify:\/\/collections\/new-arrivals",
+            "button_style_secondary": false,
+            "show_text_box": true,
+            "box_align": "middle-left"
+          }
+        },
+        "slide3": {
+          "type": "slide",
+          "settings": {
+            "image_overlay_opacity": 50,
+            "heading": "Rings · Necklaces · Bracelets · Earrings",
+            "heading_size": "h1",
+            "subheading": "Four categories of fine jewelry, curated for every woman",
+            "button_label": "Shop by Category",
+            "link": "shopify:\/\/collections\/all",
+            "button_style_secondary": false,
+            "show_text_box": true,
+            "box_align": "middle-center"
+          }
+        },
+        "slide4": {
+          "type": "slide",
+          "settings": {
+            "image_overlay_opacity": 50,
+            "heading": "Gift-Ready Luxury",
+            "heading_size": "h1",
+            "subheading": "Every order beautifully packaged — perfect for gifting",
+            "button_label": "Our Story",
+            "link": "shopify:\/\/pages\/about-us",
+            "button_style_secondary": true,
+            "show_text_box": true,
+            "box_align": "middle-center"
+          }
+        }
+      },
+      "block_order": [
+        "slide1",
+        "slide2",
+        "slide3",
+        "slide4"
+      ]
+    },
+    "ticker": {
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "<div id=\"wynn-marquee\" style=\"padding:13px 0;font-size:1.2rem;letter-spacing:0.18em;text-transform:uppercase;font-family:var(--font-heading-family);\" data-text=\"✦ Free Delivery Across Bangladesh &nbsp;&nbsp;·&nbsp;&nbsp; 100% Authentic Jewelry &nbsp;&nbsp;·&nbsp;&nbsp; DM @wynngalleryshop to Order &nbsp;&nbsp;·&nbsp;&nbsp; Rings &nbsp;·&nbsp; Necklaces &nbsp;·&nbsp; Bracelets &nbsp;·&nbsp; Earrings &nbsp;&nbsp;·&nbsp;&nbsp; Secure Luxury Packaging &nbsp;&nbsp;\">✦ Free Delivery Across Bangladesh &nbsp;&nbsp;·&nbsp;&nbsp; 100% Authentic Jewelry &nbsp;&nbsp;·&nbsp;&nbsp; DM @wynngalleryshop to Order &nbsp;&nbsp;·&nbsp;&nbsp; Rings &nbsp;·&nbsp; Necklaces &nbsp;·&nbsp; Bracelets &nbsp;·&nbsp; Earrings</div>",
+        "color_scheme": "scheme-3",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "rich_text_intro": {
+      "type": "rich-text",
+      "blocks": {
+        "caption": {
+          "type": "caption",
+          "settings": {
+            "caption": "Welcome to Wynn Gallery",
+            "text_style": "caption"
+          }
+        },
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "Where Every Piece Tells a Story",
+            "heading_size": "h2"
+          }
+        },
+        "body": {
+          "type": "text",
+          "settings": {
+            "text": "<p>At Wynn Gallery, we believe jewelry is more than adornment — it's an expression of identity, love, and timeless elegance. Each piece in our curated collection is crafted with precision, using only the finest materials to bring you luxury that lasts a lifetime. We deliver our passion for beauty directly to your doorstep, anywhere in Bangladesh.<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "caption",
+        "heading",
+        "body"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "scheme-1",
+        "full_width": true,
+        "padding_top": 80,
+        "padding_bottom": 80
+      }
+    },
+    "multicolumn": {
+      "type": "multicolumn",
+      "settings": {
+        "title": "Shop by Category",
+        "heading_size": "h2",
+        "image_width": "third",
+        "image_ratio": "square",
+        "columns_desktop": 4,
+        "column_alignment": "center",
+        "background_style": "primary",
+        "button_label": "View All Jewelry",
+        "button_link": "shopify:\/\/collections\/all",
+        "color_scheme": "scheme-2",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 60,
+        "padding_bottom": 60
+      },
+      "blocks": {
+        "rings": {
+          "type": "column",
+          "settings": {
+            "title": "Rings",
+            "text": "<p>Elegant bands and statement rings crafted for every occasion — from everyday to extraordinary.<\/p>",
+            "link_label": "Shop Rings →",
+            "link": "shopify:\/\/collections\/rings"
+          }
+        },
+        "necklaces": {
+          "type": "column",
+          "settings": {
+            "title": "Necklaces",
+            "text": "<p>Delicate chains and stunning pendants that add grace and elegance to any look.<\/p>",
+            "link_label": "Shop Necklaces →",
+            "link": "shopify:\/\/collections\/necklaces"
+          }
+        },
+        "bracelets": {
+          "type": "column",
+          "settings": {
+            "title": "Bracelets",
+            "text": "<p>Charming bangles, tennis bracelets and cuffs that adorn every wrist beautifully.<\/p>",
+            "link_label": "Shop Bracelets →",
+            "link": "shopify:\/\/collections\/bracelets"
+          }
+        },
+        "earrings": {
+          "type": "column",
+          "settings": {
+            "title": "Earrings",
+            "text": "<p>Studs, hoops, drops and chandeliers to complement your style perfectly.<\/p>",
+            "link_label": "Shop Earrings →",
+            "link": "shopify:\/\/collections\/earrings"
+          }
+        }
+      },
+      "block_order": [
+        "rings",
+        "necklaces",
+        "bracelets",
+        "earrings"
+      ]
+    },
+    "featured_collection": {
+      "type": "featured-collection",
+      "settings": {
+        "title": "New Arrivals",
+        "heading_size": "h2",
+        "description": "<p>Discover our latest curated pieces — each one a masterwork of beauty and craftsmanship.<\/p>",
+        "show_description": true,
+        "description_style": "body",
+        "collection": "",
+        "products_to_show": 8,
+        "columns_desktop": 4,
+        "full_width": false,
+        "show_view_all": true,
+        "view_all_style": "solid",
+        "enable_desktop_slider": false,
+        "color_scheme": "scheme-1",
+        "image_ratio": "portrait",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": true,
+        "quick_add": "standard",
+        "columns_mobile": "2",
+        "swipe_on_mobile": true,
+        "padding_top": 60,
+        "padding_bottom": 60
+      }
+    },
+    "image_with_text": {
+      "type": "image-with-text",
+      "settings": {
+        "image": "",
+        "height": "large",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "color_scheme": "scheme-3",
+        "mobile_content_alignment": "left",
+        "padding_top": 0,
+        "padding_bottom": 0
+      },
+      "blocks": {
+        "caption": {
+          "type": "caption",
+          "settings": {
+            "caption": "Our Promise to You",
+            "text_style": "caption"
+          }
+        },
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "Crafted with Passion, Delivered with Love",
+            "heading_size": "h2"
+          }
+        },
+        "text": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Wynn Gallery was born from a deep passion for beautiful jewelry and a commitment to making true luxury accessible across Bangladesh. We source the finest materials and celebrate the work of skilled artisans to create pieces that become cherished heirlooms. Every order is lovingly packaged and delivered safely to your doorstep — from Dhaka to Chittagong and everywhere in between.<\/p>",
+            "text_style": "body"
+          }
+        },
+        "button": {
+          "type": "button",
+          "settings": {
+            "button_label": "Discover Our Story",
+            "button_link": "shopify:\/\/pages\/about-us",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "caption",
+        "heading",
+        "text",
+        "button"
+      ]
+    },
+    "collection_list": {
+      "type": "collection-list",
+      "settings": {
+        "title": "Browse Our Collections",
+        "heading_size": "h2",
+        "image_ratio": "square",
+        "columns_desktop": 4,
+        "color_scheme": "scheme-4",
+        "show_view_all": true,
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 60,
+        "padding_bottom": 60
+      },
+      "blocks": {
+        "col_rings": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": ""
+          }
+        },
+        "col_necklaces": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": ""
+          }
+        },
+        "col_bracelets": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": ""
+          }
+        },
+        "col_earrings": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": ""
+          }
+        }
+      },
+      "block_order": [
+        "col_rings",
+        "col_necklaces",
+        "col_bracelets",
+        "col_earrings"
+      ]
+    },
+    "multirow": {
+      "type": "multirow",
+      "settings": {
+        "image_height": "medium",
+        "desktop_image_width": "medium",
+        "heading_size": "h2",
+        "text_style": "body",
+        "button_style": "secondary",
+        "desktop_content_alignment": "left",
+        "desktop_content_position": "middle",
+        "image_layout": "alternate",
+        "section_color_scheme": "scheme-2",
+        "row_color_scheme": "scheme-1",
+        "mobile_content_alignment": "left",
+        "padding_top": 60,
+        "padding_bottom": 60
+      },
+      "blocks": {
+        "row1": {
+          "type": "row",
+          "settings": {
+            "image": "",
+            "caption": "Nationwide Delivery",
+            "heading": "We Deliver All Across Bangladesh",
+            "text": "<p>From Dhaka to Chittagong, Sylhet to Rajshahi — Wynn Gallery delivers your favourite jewelry pieces safely to your doorstep. Enjoy fast, reliable shipping with secure packaging designed to protect every precious purchase on its journey to you.<\/p>",
+            "button_label": "Shipping Information",
+            "button_link": "shopify:\/\/pages\/shipping"
+          }
+        },
+        "row2": {
+          "type": "row",
+          "settings": {
+            "image": "",
+            "caption": "Signature Presentation",
+            "heading": "Gift-Ready Luxury Packaging",
+            "text": "<p>Every Wynn Gallery purchase arrives in our signature luxury packaging — perfect for gifting or treating yourself. Our elegant boxes and velvet pouches ensure your jewelry is beautifully protected and presented, making every unboxing a moment to remember.<\/p>",
+            "button_label": "Shop Gifts",
+            "button_link": "shopify:\/\/collections\/all"
+          }
+        },
+        "row3": {
+          "type": "row",
+          "settings": {
+            "image": "",
+            "caption": "Verified Authenticity",
+            "heading": "100% Authentic Quality Jewelry",
+            "text": "<p>Every piece we carry at Wynn Gallery is authentic and quality-verified. We stand behind the craftsmanship of our entire collection, ensuring you receive exactly what you see — and more. Browse with complete confidence and shop with total peace of mind.<\/p>",
+            "button_label": "Shop All Jewelry",
+            "button_link": "shopify:\/\/collections\/all"
+          }
+        }
+      },
+      "block_order": [
+        "row1",
+        "row2",
+        "row3"
+      ]
+    },
+    "email_signup": {
+      "type": "newsletter",
+      "settings": {
+        "color_scheme": "scheme-3",
+        "full_width": true,
+        "padding_top": 80,
+        "padding_bottom": 80
+      },
+      "blocks": {
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "Join the Wynn Family",
+            "heading_size": "h2"
+          }
+        },
+        "paragraph": {
+          "type": "paragraph",
+          "settings": {
+            "text": "<p>Subscribe to receive exclusive offers, new arrivals, and styling inspiration. Be the first to know about our latest collections and special promotions.<\/p>"
+          }
+        },
+        "email_form": {
+          "type": "email_form"
+        }
+      },
+      "block_order": [
+        "heading",
+        "paragraph",
+        "email_form"
+      ]
+    }
+  },
+  "order": [
+    "slideshow",
+    "ticker",
+    "rich_text_intro",
+    "multicolumn",
+    "featured_collection",
+    "image_with_text",
+    "collection_list",
+    "multirow",
+    "email_signup"
+  ]
+}
